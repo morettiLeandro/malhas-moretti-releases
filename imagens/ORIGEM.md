@@ -1,0 +1,1 @@
+Capturas de demonstração revisadas visualmente. Fonte: CI 47729411676; commit 65f6a4f28b902977c68e8f1c7be6225347d54d1f, interface equivalente à v0.1.201. Nenhum dado real ou senha foi publicado. Diálogos de fichas antigas e cartões não copiados por corte nas capturas; tutoriais apontam o acesso pelo Caixa.
